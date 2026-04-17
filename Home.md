@@ -46,7 +46,7 @@
 * **06:00 ~ 12:00 이서연**
 설정 및 스토리 https://www.notion.so/1-13-32ee5a296e4c8042a157cc231fb89061
 * **12:00 ~ 18:00 코토리**
-설정 및 스토리 https://www.notion.so/V3-336b192dec5a8017a853e260d3d3ed98?source=copy_link
+설정 및 스토리 https://www.notion.so/345b192dec5a8093a393c17f86ddc989?source=copy_link
 * **18:00 ~ 00:00 최시은**
 설정 및 스토리 https://www.notion.so/3322c67a194480e298fac89df6ce020e
 
